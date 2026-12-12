@@ -33,7 +33,7 @@ AI creative-intelligence platform for performance-marketing teams: ad breakdowns
 
 ---
 
-### 🧭 [AxiomQ](https://axiomq.com/), Software Consultancy
+### 🧭 [AxiomQ](https://axiomq.com/), Software Development Company
 > *May 2022 - Oct 2026 · Novi Sad, Serbia*
 
 - Interviewed candidates for AxiomQ's backend and DevOps engineering roles.
